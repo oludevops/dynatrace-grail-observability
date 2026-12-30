@@ -57,7 +57,5 @@ and auto-remediates on failure verdict.
 
 - The async nature of SRG is critical: Step 1 returns an execution ID,
   not the verdict. Step 2 must listen for the verdict event separately.
-- Candidates who design this synchronously (expecting the verdict from Step 1)
-  have not used SRG in a real pipeline.
 - Warning verdicts do not block deployment — they serve as a noise buffer
   between a healthy pass and a hard failure requiring rollback.
